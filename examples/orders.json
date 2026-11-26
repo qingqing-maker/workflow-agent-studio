@@ -1,0 +1,8 @@
+{
+  "A101": {
+    "order_id": "A101",
+    "shipping_status": "运输中",
+    "delivery_window_missed": true,
+    "refund_eligible": null
+  }
+}
